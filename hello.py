@@ -11,3 +11,4 @@ While I debug with hope, caffeine, and prayer.
 """
 
 print(sonnet)
+print("नमस्ते")  # Hindi greeting meaning "Hello"
